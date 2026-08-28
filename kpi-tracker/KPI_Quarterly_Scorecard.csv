@@ -1,0 +1,8 @@
+Objective,KPI ID,KPI Name,Definition,Unit,Quarter,Target,Actual,% Achieved,Weight,Weighted Score,RAG,Owner,Data Source,Comments
+Financial,FIN-01,Operating margin %,Net operating surplus / total revenue,%,2026 Q3,8.0,6.4,,0.20,, ,CFO,Financial system,Lower grant receipts impacted margin
+Customer,CUS-01,Net Promoter Score,Average NPS score on stakeholder survey,score (0-10),2026 Q3,40,42,,0.10,, ,Head of Communications,Survey tool,Exceeded target
+Process,PRO-01,On-time project completion,Projects completed by planned date / total projects,%,2026 Q3,90,81,,0.15,, ,PMO,Project tracker,Some delays due to vendor
+People,PEO-01,Staff engagement index,Quarterly engagement survey index,score(0-100),2026 Q3,75,70,,0.10,, ,HR,Engagement survey,Action plan being developed
+Financial,FIN-02,Cash runway,Months of cash runway at current burn,months,2026 Q3,12,14,,0.15,, ,CFO,Banking reports,Strong donations this quarter
+Process,PRO-02,Avg cycle time,Average days to complete core process,days,2026 Q3,10,12,,0.10,, ,COO,Ops logs,Process bottleneck identified
+Customer,CUS-02,Stakeholder response time,Average days to respond to stakeholder queries,days,2026 Q3,5,4,,0.10,, ,Support,CRM,Improved triage
